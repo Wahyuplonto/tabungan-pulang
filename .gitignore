@@ -1,0 +1,7 @@
+/target
+**/target
+*.wasm
+.stellar
+.env
+
+web/node_modules/
