@@ -1,0 +1,21 @@
+{
+  "name": "tabungan-pulang-web",
+  "version": "0.2.0",
+  "description": "Tabungan Pulang — celengan target PMI di Stellar/Soroban testnet (web app)",
+  "scripts": {
+    "build": "esbuild src/main.js --bundle --minify --format=iife --outfile=dist/app.js",
+    "serve": "python3 -m http.server 4173",
+    "test": "node --test test/logic.test.mjs",
+    "test:onchain": "node test/onchain.mjs",
+    "test:dom": "node test/dom-smoke.mjs"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@stellar/stellar-sdk": "^17.5.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "jsdom": "^31.3.0"
+  },
+  "type": "module"
+}
